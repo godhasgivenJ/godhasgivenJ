@@ -1,0 +1,13 @@
+# Hey, I'm Jonathan! 👋
+
+🎓 First-year B.Tech student
+💻 Exploring technology and development
+🚀 Learning, building, and experimenting
+
+### Currently
+- Exploring different areas of technology
+- Learning programming
+- Working on projects
+
+### Connect with me
+- GitHub: [@godhasgivenJ](https://github.com/godhasgivenJ)
