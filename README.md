@@ -10,5 +10,5 @@
 - Working on projects
 
 ### Connect with me
-- GitHub: [@godhasgivenJ](https://github.com/godhasgivenJ)
+- GitHub: [@jonathanrony](https://github.com/jonathanrony)
 - Linkedin: [Jonathan Rony](https://www.linkedin.com/in/jonathan-rony/)
