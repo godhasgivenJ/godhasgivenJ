@@ -11,3 +11,4 @@
 
 ### Connect with me
 - GitHub: [@godhasgivenJ](https://github.com/godhasgivenJ)
+- Linkedin: [Jonathan Rony](https://www.linkedin.com/in/jonathan-rony/)
